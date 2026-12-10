@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-10",
+    "exportDate": "2026-12-10T07:21:04.236Z",
+    "collections": {
+      "users": 1,
+      "growth_records": 252,
+      "vaccines": 28,
+      "milestones": 34,
+      "diary_entries": 3,
+      "medications": 3,
+      "doctor_visits": 6,
+      "blood_pressure": 60
+    },
+    "totalDocs": 387
+  },
+  {
     "date": "2026-12-09",
     "exportDate": "2026-12-09T03:15:01.167Z",
     "collections": {
@@ -422,21 +437,6 @@
   {
     "date": "2026-11-03",
     "exportDate": "2026-11-03T22:55:07.271Z",
-    "collections": {
-      "users": 1,
-      "growth_records": 252,
-      "vaccines": 28,
-      "milestones": 34,
-      "diary_entries": 3,
-      "medications": 3,
-      "doctor_visits": 6,
-      "blood_pressure": 60
-    },
-    "totalDocs": 387
-  },
-  {
-    "date": "2026-11-01",
-    "exportDate": "2026-11-01T21:42:31.460Z",
     "collections": {
       "users": 1,
       "growth_records": 252,
